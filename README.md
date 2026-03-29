@@ -1,0 +1,2 @@
+# AzureBicepStorageAccount
+azure bicep code
